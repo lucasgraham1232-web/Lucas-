@@ -557,9 +557,7 @@ export default function Home() {
           </div>
 
           <a
-            href="https://calendly.com" // Replace with your actual Calendly link
-            target="_blank"
-            rel="noopener noreferrer"
+            href={bookCallUrl}
             className="cta-button pulse-glow inline-flex items-center gap-2 text-white font-bold py-5 px-10 rounded-full text-xl"
           >
             Book Your Free Strategy Call
